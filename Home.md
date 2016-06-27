@@ -1,5 +1,14 @@
-# Lyra Submit Multiple Jobs
-Making submitting multiple jobs to the Lyra HPC easy! 
+**RemoteLyraR** is designed around the philosophy of making QUT's HPC (Lyra) resources more accessible to the average R user. This package allows the user to:
+* Run R scripts and projects stored on the HPC file server
+* Transfer and run locally stored projects
+* Automate batch job submission
+
+You can install the latest version of **RemoteLyraR** with 
+````R
+devtools::install_github("A-Simmons/RemoteLyraR")
+````
+If you encounter a clear bug, please file a minimal reproducible example on [github](https://github.com/A-Simmons/RemoteLyraR/issues). 
+
 
 This script is a no-dependency, easy to use solution for submiting multiple jobs to Lyra where each job requires different parameters to be loaded. Could be as something as simple as guaranteeing the random number generator seed is different for each job to a script that loads 50 parameters that change from job to job.
 
